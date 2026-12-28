@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: seedly-deployment
+  labels:
+    app: seed
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: seed
+  template:
+    metadata:
+      labels:
+        app: seed
+    spec:
+      containers:
+      - name: seed
+        image: palak0710/frontend
+        ports:
+        - containerPort: 5173
