@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: seed
-        image: palak0710/frontend
+        image: palak0710/frontend:latest
         ports:
         - containerPort: 5173
