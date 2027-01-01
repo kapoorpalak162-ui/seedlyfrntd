@@ -3,19 +3,19 @@ kind: Deployment
 metadata:
   name: seedly-deployment
   labels:
-    app: seed
+    app: seedf
 spec:
   replicas: 3
   selector:
     matchLabels:
-      app: seed
+      app: seedf
   template:
     metadata:
       labels:
-        app: seed
+        app: seedf
     spec:
       containers:
-      - name: seed
+      - name: seedf
         image: palak0710/frontend:latest
         ports:
         - containerPort: 5173
