@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: seedly-deployment
+  name: seedlyf-deployment
   labels:
     app: seedf
 spec:
